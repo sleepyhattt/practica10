@@ -18,16 +18,16 @@ const IMAGE_ASPECTS = [1, 1, 1, 1, 1, 1];
 
 const FACE_NAMES = [
 
-  "-10",
+  "Falling Down",
 
-  "-6",
+  "Why",
 
-  "-7",
+  "Hope",
 
-  "-8",
+  "Save Me",
 
-  "Linda Howell",
+  "OK GOOD",
 
-  "Watercolor People Linda Howell"
+  "Fever"
 
 ];
