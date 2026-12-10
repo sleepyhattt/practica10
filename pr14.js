@@ -1,16 +1,16 @@
 const IMAGE_SRCS = [
 
-  "https://raw.githack.com/sleepyhattt/practica10/80c43a2644c7cef8ba04d03d1d3571e09313374e/%20-10.jpg",
+  "https://raw.githack.com/sleepyhattt/practica10/7815e6ebed847ead8aefb4e954fc9764f2a21d5f/Falling%20Down.jpg",
 
-  "https://raw.githack.com/sleepyhattt/practica10/80c43a2644c7cef8ba04d03d1d3571e09313374e/%20-6.jpg",
+  "https://raw.githack.com/sleepyhattt/practica10/7815e6ebed847ead8aefb4e954fc9764f2a21d5f/Why.jpg",
 
-  "https://raw.githack.com/sleepyhattt/practica10/80c43a2644c7cef8ba04d03d1d3571e09313374e/%20-7.jpg",
+  "https://raw.githack.com/sleepyhattt/practica10/7815e6ebed847ead8aefb4e954fc9764f2a21d5f/Hope.jpg",
 
-  "https://raw.githack.com/sleepyhattt/practica10/80c43a2644c7cef8ba04d03d1d3571e09313374e/%20-8.jpg",
+  "https://raw.githack.com/sleepyhattt/practica10/7815e6ebed847ead8aefb4e954fc9764f2a21d5f/Save%20Me.jpg",
 
-  "https://raw.githack.com/sleepyhattt/practica10/80c43a2644c7cef8ba04d03d1d3571e09313374e/Linda%20Howell.jpg",
+  "https://raw.githack.com/sleepyhattt/practica10/7815e6ebed847ead8aefb4e954fc9764f2a21d5f/OK%20GOOD.jpg",
 
-  "https://raw.githack.com/sleepyhattt/practica10/80c43a2644c7cef8ba04d03d1d3571e09313374e/Watercolor%20People%20Linda%20Howell.jpg"
+  "https://raw.githack.com/sleepyhattt/practica10/7815e6ebed847ead8aefb4e954fc9764f2a21d5f/Fever.jpg"
 
 ];
 
